@@ -1,0 +1,282 @@
+:root {
+    /* --- צבעי מותג (כחול ביטוח לאומי) --- */
+    --primary-blue: #005aa3;     /* הבר העליון, כפתורים, טקסט כותרות, והפס מעל הקלפים */
+    --nav-active-bg: #ffffff;    /* צבע רקע לכפתור הפעיל בתפריט */
+
+    /* --- צבעי רקע (Backgrounds) --- */
+    --bg-main: #ffffff;          /* רקע הדף והקלפים */
+    --bg-info-box: #eef4f9;      /* הרקע התכלת-בהיר של תיבת "חשוב לדעת" */
+    --bg-table-header: #f4f7fa;  /* רקע כותרות הטבלה (thead) והפוטר (footer) */
+
+    /* --- צבעי טקסט וגבולות (Borders & Text) --- */
+    --text-main: #212529;        /* טקסט כהה ראשי (במקום שחור מוחלט שמעייף את העין) */
+    --text-muted: #6c757d;       /* אפור עבור טקסט משני (כמו נתיב הניווט "דף הבית / יומן תלונות") */
+    --border-color: #dce1e6;     /* גבולות (Borders) של הקלפים וקווים מפרידים בטבלה */
+
+    /* --- צבעי תגים (Badges / Status) --- */
+    --badge-urgent-bg: #e6f0fa;  /* רקע תכלת לסטטוס "דחוף מאוד" */
+    --badge-urgent-text: #005aa3;/* טקסט כחול לסטטוס "דחוף מאוד" (זהה ל-primary) */
+    
+    --badge-pending-bg: #fdf0e3; /* רקע צהבהב-כתום לסטטוס "לא טופל" */
+    --badge-pending-text: #c05c00;/* טקסט כתום-חלודה לסטטוס "לא טופל" */
+}
+
+
+*{
+    margin: 0; font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+body {margin: 0; background-color: var(--bg-main);}
+
+header {
+    border-top: 5px solid var(--primary-blue);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 40px;
+    /* background-color: ; */
+}
+
+header a {margin-right: auto; color: var(--primary-blue);}
+
+header img {width: 55px;}
+header h1 {margin: 0; color: var(--primary-blue);}
+header p {margin: 0; color: grey; font-size: 16px;}
+
+nav {
+    display: flex;
+    gap: 10px;
+    background: #1a5fa8;
+    padding: 0 40px;
+}
+
+a { text-decoration: none;}
+
+nav a {padding: 14px 20px; color: white;}
+nav a.active {background: white; color: #1a5fa8; border-bottom: 4px solid rgba(255, 166, 0, 0.747);}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-bottom: solid;
+}
+main > p {
+    padding-top: 25px;
+}
+
+.firstBlock {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.headMain {
+    display: flex;
+    flex-direction: column;
+    justify-self: end;
+    margin: 2rem 0;
+    gap: 5px;
+}
+.headForBtn{
+    align-content: center;    
+    
+}
+
+.headForBtn > .btn {
+    background-color: #1a5fa8;
+    color: white;
+    padding: 10px 20px;
+    border: 0 solid;
+}
+
+
+.warningMsg {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-info-box);
+    gap: 1rem;
+    padding: 10px 2rem;
+    border-right: 4px solid var(--primary-blue);
+}
+
+.dashboardCards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) ;
+    gap: 10px;
+       
+}
+
+.numbersCard{
+    background-color: white;
+    border: 0.5px solid gray;
+    border-top: 5px solid #1a5fa8;
+    padding: 1rem;
+}
+
+.mainSession {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+}
+
+.titles {
+    display: grid;
+    width: 50%;
+}
+
+
+#resetBtn {
+    color: #1a5fa8;
+    background-color: unset;
+    border: 0;
+    font-size: medium;
+    font-weight: 700;
+    
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;    
+}
+
+
+th {
+    background-color: var(--bg-table-header);
+    padding: 15px;
+    text-align: right;
+    color: var(--text-main);
+    font-weight: bold;
+}
+
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: right;
+}
+
+
+footer {
+    display: flex;
+    flex-direction: row;
+    padding: 12px;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+    background-color: #f2f6fa;
+    border-top: 1px solid #1a5fa8 ;
+    margin-top: 10rem;
+    
+}
+
+footer img {
+    width: 45px;
+    flex-shrink: 0;
+}
+
+footer p {max-width: 40%;}
+
+footer a {
+    border: 0;
+    background-color: unset;
+    color: #1a5fa8;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+.logBtn {
+   background-color: unset; 
+   border: 0;
+   font-size: 16px;
+   font-weight: 700;
+   color:var(--badge-urgent-text) ;
+
+}
+
+.contactSection {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-main);
+    align-items: flex-start;
+    border:1px solid #dce1e6;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-collapse: collapse;
+    padding: 2rem;
+
+}
+
+
+
+.headerContactSection {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+       
+}
+
+.dot{
+    color: red;
+}
+
+
+.contactMain {
+    width: 50rem;
+}
+
+
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    padding: 4rem 2rem;
+    width: 100%;
+}
+
+
+.full-width {
+    grid-column: 1 /-1;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+
+
+.buttonsForm {
+    display: flex;
+    gap: 1rem;
+    margin-top: 4rem;
+    
+}
+
+#submitButton {
+    padding: 1rem 2rem;
+    color: var(--bg-main);
+    background-color: var(--primary-blue);
+    border: 0px;
+}
+
+#cancelButton {
+    padding: 1rem 2rem;
+    color: var(--primary-blue);
+    background-color:var(--bg-main) ;
+    border: 1.5px solid ;
+}

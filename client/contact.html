@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הגשת תלונות | הביטוח הלאומי</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js" defer></script>
+</head>
+<body>
+     <header>
+      <img src="images.png" alt="logo of bituach leumi" />
+      <div class="logo headerSide">
+        <h1 class="logoName">הביטוח הלאומי</h1>
+        <p>לצידך ברגעים החשובים של החיים</p>
+    </div>
+        <a href="#">
+          השירות המקומי שלך
+        </a>
+    </header>
+      <nav class="reference navbar">
+        <a class="btn navbarBtn" id="logBtn" href="logPage.html" >יומן התלונות</a>
+        <a class="btn navbarBtn active" id="contactBtn" href="contact.html">הגשת תלונה חדשה</a>
+      </nav>
+      <main class="contactMain">
+      <p>יומן התלונות / הגשת תלונה</p>
+      <div class="firstBlock">
+      <div class="headMain">
+        <h4>פנייה חדשה</h4>
+        <h1>הגשת תלונה</h1>
+      </div>
+        <div class="backBtn">
+          <button class="btn logBtn" id="backToLogPage">חזרה ליומן</button>
+      </div>
+      </div>
+      <div class="warningMsg">
+        <h4>המידע נשאר אצלך</h4>
+        <p>
+          הטופס נשמר בדפדפן בלבד ואינו מועבר לביטוח הלאומי
+        </p>
+      </div>
+      <section class="contactSection">
+        <div class="headerContactSection">
+          <p>פרטי הפניה</p>
+          <h1>מילוי טופס תלונה</h1>
+          <span class="dot">* שדות חובה</span>
+        </div>
+        <div class="inputForm">
+        <form id="myForm">
+          <div class="form-group full-width">
+          <label for="name">שם המתלוננן/ת <span class="dot">*</span></label>
+          <input type="text" id="name" name="name" placeholder="נא לכתוב שם מלא" required>
+          </div>
+          <div class="form-group">
+          <label for="subject">נושא התלונה</label>
+          <select name="subject" id="subject">
+            <option value="זמן המתנה בטלפון">זמן המתנה בטלפון</option>
+            <option value="עיכוב בתשלום">עיכוב בתשלום</option>
+            <option value="טיפול בפניה">טיפול בפניה</option>
+            <option value="אתר ואפלקציה">אתר ואפלקציה</option>
+            <option value="שירות בסניף">שירות בסניף</option>
+            <option value="אחר">אחר</option>
+          </select>
+          </div>
+          <div class="form-group">
+          <label for="urgency">רמת דחיפות</label>
+          <select name="urgency" id="urgency">
+            <option value="לא דחוף">לא דחוף</option>
+            <option value="דחוף">דחוף</option>
+            <option value="דחוף מאד">דחוף מאד</option>
+          </select>
+          </div>
+          <div class="form-group full-width">
+          <label for="content">נושא הפניה <span class="dot">*</span></label>
+          <textarea name="content" id="content" placeholder="כתבו כאן את פרטי התלונה" required></textarea>
+          <p>מומלץ לציין בקצרה מה קרה ומתי.</p>
+          </div>
+          <div class="buttonsForm">
+            <button type="submit" id="submitButton">שליחת התלונה</button>
+            <button type="reset" id="cancelButton">ביטול וחזרה</button>
+          </div>
+        </form>
+        <div class="messageToUser">
+          <p id="messageToUser"></p>
+        </div>
+        </div>
+      </section>
+      </main>
+       <footer>
+        <img src="images.png" alt="logo">
+        <p>האתר הזה לא שולח שום נתון לשום שרת - כי אין שרת. כל תלונה שנרשמת כאן רק בדפדפן שבו היא נכתבה, בדיוק כמו תלונה שנשארת במגירה שאיש לא פותחת. זה לא מקום לפתור בעיות. זה מקום לפרוק אותם.</p>
+        <a href="./logPage.html">יומן התלונות</a>
+    </footer>
+</body>
+</html>
